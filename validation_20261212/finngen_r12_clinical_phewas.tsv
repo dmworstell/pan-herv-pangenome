@@ -1,0 +1,266 @@
+lead	vid38	phenocode	phenostring	category	pval	beta_alt	beta_elem_present	sebeta	n_cases	n_controls
+HML2_SCAN_00010	15_63081928_C_T	J10_ASTHMACOPDKELA	Asthma/COPD (KELA code 203)	X Diseases of the respiratory system (J10_)	0.000746517512047592	0.0235722	0.02357	0.00699078	59317	409070
+HML2_SCAN_00010	15_63081928_C_T	RX_STATIN	Statin medication	IX Diseases of the circulatory system (I9_)	0.000764786124600273	-0.0182758	-0.01828	0.00543077	183578	316770
+HML2_SCAN_00010	15_63081928_C_T	N14_POSTMENBLEED	Postmenopausal bleeding	XIV Diseases of the genitourinary system (N14_)	0.0007950052561700585	-0.0464923	-0.04649	0.0138595	16009	130160
+HML2_SCAN_00010	15_63081928_C_T	C3_BREAST_EXALLC	Malignant neoplasm of breast, excluding all cancers (controls excluding all cancers)	II Neoplasms, from cancer register (ICD-O-3)	0.0009291589189025876	-0.0366512	-0.03665	0.0110691	24270	222078
+HML2_SCAN_00010	15_63081928_C_T	O15_ICP_EXMORE	Intrahepatic Cholestasis of Pregnancy (ICP)  (more control exclusions)	XV Pregnancy, childbirth and the puerperium (O15_)	0.0010660805009534706	0.0986659	0.09867	0.0301502	2853	177289
+HML2_SCAN_00010	15_63081928_C_T	C3_BREAST_ERPLUS_EXALLC	Malignant neoplasm of breast, ER-positive, excluding all cancers (controls excluding all cancers)	II Neoplasms, from cancer register (ICD-O-3)	0.0012438556980829338	-0.0445525	-0.04455	0.0137992	14540	221705
+HML2_SCAN_00010	15_63081928_C_T	M13_POSTOPMUSCULOSKE	Postprocedural musculoskeletal disorders, not elsewhere classified	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0014939291450714806	-0.0988352	-0.09884	0.0311208	2467	494616
+HML2_SCAN_00010	15_63081928_C_T	H7_IRIDOACUTE	Acute and subacute iridocyclitis	VII Diseases of the eye and adnexa (H7_)	0.001946390606617421	-0.0535909	-0.05359	0.0172969	8334	473095
+HML2_SCAN_00010	15_63081928_C_T	O15_ICP_WIDE_EXMORE	Intrahepatic Cholestasis of Pregnancy (ICP) , incl. ICD-8 (more control exclusions)	XV Pregnancy, childbirth and the puerperium (O15_)	0.002622104525073029	0.0820033	0.082	0.0272537	3482	176660
+HML2_SCAN_00010	15_63081928_C_T	I9_HYPTENS	Hypertension	IX Diseases of the circulatory system (I9_)	0.002672821770299265	-0.0167044	-0.0167	0.00556246	154630	345634
+HML2_SCAN_00010	15_63081928_C_T	L12_ACNE_NAS	Other  and unspecified acne	XII Diseases of the skin and subcutaneous tissue (L12_)	0.0027039583641088436	-0.199253	-0.19925	0.0664281	507	476404
+HML2_SCAN_00010	15_63081928_C_T	RX_ANTIHYP	Antihypertensive medication - note that there are other indications	Drug purchase endpoints	0.002745933402343587	-0.0158647	-0.01586	0.00529735	273281	227067
+HML2_SCAN_00010	15_63081928_C_T	L12_NAIL_INGROW	Ingrowing nail	XII Diseases of the skin and subcutaneous tissue (L12_)	0.0027796492632328387	0.104099	0.1041	0.0348029	2074	476404
+HML2_SCAN_00010	15_63081928_C_T	EPISEIZALCO	Epileptic seizures related to alcohol	Alcohol related diseases	0.0029325133643274947	0.322941	0.32294	0.108561	206	500142
+HML2_SCAN_00010	15_63081928_C_T	I9_PVT	Portal vein thrombosis	IX Diseases of the circulatory system (I9_)	0.00301897835988381	-0.195721	-0.19572	0.0659928	511	432223
+HML2_SCAN_00010	15_63081928_C_T	F5_SLEEP_NOS	Sleep disorders, other/unspecified	V Mental and behavioural disorders (F5_)	0.005940869328190555	-0.119284	-0.11928	0.0433596	1249	490763
+HML2_SCAN_00010	15_63081928_C_T	FG_CVD	Cardiovascular diseases (excluding rheumatic etc)	Cardiometabolic endpoints	0.013600347340566383	-0.0134456	-0.01345	0.00544873	247538	252810
+HML2_SCAN_00010	15_63081928_C_T	I9_HYPTENSESS	Hypertension, essential	IX Diseases of the circulatory system (I9_)	0.014228201269286983	-0.0143566	-0.01436	0.0058564	132515	345634
+HML2_SCAN_00010	15_63081928_C_T	I9_NONISCHCARDMYOP_STRICT	Nonischemic cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.015131779355893542	0.0832532	0.08325	0.0342718	2108	413400
+HML2_SCAN_00010	15_63081928_C_T	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.019650336870902663	-0.01558	-0.01558	0.00667819	65076	430194
+HML2_SCAN_00010	15_63081928_C_T	FG_CARDMYO	Cardiomyopathy (excluding other)	Cardiometabolic endpoints	0.023987224512247267	0.0491998	0.0492	0.0217955	5351	394279
+HML2_SCAN_00010	15_63081928_C_T	I9_HYPTENSHD	Hypertensive Heart Disease	IX Diseases of the circulatory system (I9_)	0.030935703739687237	-0.0336939	-0.03369	0.0156143	11728	345634
+HML2_SCAN_00010	15_63081928_C_T	I9_CARDMYOOTH	Cardiomyopathy, other and unspecified	IX Diseases of the circulatory system (I9_)	0.03362327402081008	0.0600585	0.06006	0.0282687	3122	375343
+HML2_SCAN_00010	15_63081928_C_T	KRA_PSY_SLEEP_NONORG_EXMORE	Nonorganic sleeping disorders (more control exclusions)	Psychiatric endpoints from Katri Räikkönen	0.04094680308981835	-0.036902	-0.0369	0.0180532	8336	362304
+HML2_SCAN_00010	15_63081928_C_T	E4_HYPERCHOL	Pure hypercholesterolaemia	IV Endocrine, nutritional and metabolic diseases (E4_)	1.0		NA		42985	420066
+HML2_SCAN_00010	15_63081928_C_T	I9_AF	Atrial fibrillation and flutter	IX Diseases of the circulatory system (I9_)	1.0		NA		63532	252810
+HML2_SCAN_00010	15_63081928_C_T	I9_CHD	Major coronary heart disease event	IX Diseases of the circulatory system (I9_)	1.0		NA		56650	443698
+HML2_SCAN_00010	15_63081928_C_T	I9_HEARTFAIL	Heart failure, strict	IX Diseases of the circulatory system (I9_)	1.0		NA		37653	462695
+HML2_SCAN_00010	15_63081928_C_T	I9_IHD	Ischaemic heart disease, wide definition	IX Diseases of the circulatory system (I9_)	1.0		NA		84088	416260
+HML2_SCAN_00010	15_63081928_C_T	N14_CHRONKIDNEYDIS	Chronic kidney disease	XIV Diseases of the genitourinary system (N14_)	1.0		NA		12787	480448
+HML2_SCAN_00010	15_63081928_C_T	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	1.0		NA		82878	403489
+CURATED_PNMA8B_pG163S	19_46500649_C_T	E4_HYPERURI	Hyperuricaemia without signs of inflammatory arthritis and tophaceous disease	IV Endocrine, nutritional and metabolic diseases (E4_)	0.0007612021390057183	0.469098	0.4691	0.139341	157	420066
+CURATED_PNMA8B_pG163S	19_46500649_C_T	N14_FEMALE_GENITAL_DYSPLASIA_NOS	Dysplastic lesion of unknown severity in the cervix uteri, vagina or vulva	XIV Diseases of the genitourinary system (N14_)	0.0010479003851985539	-0.350762	-0.35076	0.107026	446	281618
+CURATED_PNMA8B_pG163S	19_46500649_C_T	Q17_CONGEN_MALFO_GALLB_BILE_DUCTS_LIVER	Congenital malformations of gallbladder, bile ducts and liver	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.001065638739114778	0.347842	0.34784	0.106289	315	498691
+CURATED_PNMA8B_pG163S	19_46500649_C_T	Q17_OTHER_CONGEN_MALFO_DIGES_SYSTEM2	Other congenital malformations of digestive system	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.0015289032364734488	0.571377	0.57138	0.180294	82	498691
+CURATED_PNMA8B_pG163S	19_46500649_C_T	F5_SOMATOFORM	Somatoform disorder	V Mental and behavioural disorders (F5_)	0.002244657066997773	0.0757898	0.07579	0.024802	7148	444414
+CURATED_PNMA8B_pG163S	19_46500649_C_T	M13_SPONDYLINFLAMNAS	Other specified/unspecified inflammatory spondylopathies	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0023551577404207816	-0.150838	-0.15084	0.0495955	1986	353224
+CURATED_PNMA8B_pG163S	19_46500649_C_T	N14_CERVICAL_DYSPLASIA_NOS	Dysplastic lesion of unknown severity of the cervix uteri	XIV Diseases of the genitourinary system (N14_)	0.002431140174028064	-0.360202	-0.3602	0.118809	358	281706
+CURATED_PNMA8B_pG163S	19_46500649_C_T	D3_ANAEMIANAS	Other and unspecified anaemias	III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_)	0.00295542538988385	0.0463134	0.04631	0.0155815	18961	479581
+CURATED_PNMA8B_pG163S	19_46500649_C_T	E4_PARANAS	Disorders of parathyroid gland, other and/or unspecified	IV Endocrine, nutritional and metabolic diseases (E4_)	0.0032383217741083245	-0.4266	-0.4266	0.144897	234	479069
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_PAROXTAC	Paroxysmal tachycardia	IX Diseases of the circulatory system (I9_)	0.0034264152948598275	-0.058666	-0.05867	0.0200455	12878	252810
+CURATED_PNMA8B_pG163S	19_46500649_C_T	P16_RESPI_DISTR_NEWBO	Respiratory distress of newborn	XVI Certain conditions originating in the perinatal period (P16_)	0.003462262564585446	0.278899	0.2789	0.095402	498	499476
+CURATED_PNMA8B_pG163S	19_46500649_C_T	E4_HYPERCHOL	Pure hypercholesterolaemia	IV Endocrine, nutritional and metabolic diseases (E4_)	0.0051783332990968664	-0.0313275	-0.03133	0.0112055	42985	420066
+CURATED_PNMA8B_pG163S	19_46500649_C_T	O15_ICP_WIDE_EXMORE	Intrahepatic Cholestasis of Pregnancy (ICP) , incl. ICD-8 (more control exclusions)	XV Pregnancy, childbirth and the puerperium (O15_)	0.005660176840087388	0.0982579	0.09826	0.0355126	3482	176660
+CURATED_PNMA8B_pG163S	19_46500649_C_T	AD_LO_EXMORE	Alzheimer’s disease (Late onset) (more control exclusions)	Neurological endpoints	0.005675968806057926	0.069466	0.06947	0.0251148	9690	216472
+CURATED_PNMA8B_pG163S	19_46500649_C_T	O15_ICP_WIDE	Intrahepatic Cholestasis of Pregnancy (ICP) , incl. ICD-8	XV Pregnancy, childbirth and the puerperium (O15_)	0.00578948589245763	0.0972174	0.09722	0.0352305	3482	278582
+CURATED_PNMA8B_pG163S	19_46500649_C_T	E4_LIPOPROT	Disorders of lipoprotein metabolism and other lipidaemias	IV Endocrine, nutritional and metabolic diseases (E4_)	0.007711342628138334	-0.0260664	-0.02607	0.00978302	59366	420066
+CURATED_PNMA8B_pG163S	19_46500649_C_T	P16_RESPI_CARDIOV_DISORD_SPECIFIC_PERINA_PERIOD	Respiratory and cardiovascular disorders specific to the perinatal period	XVI Certain conditions originating in the perinatal period (P16_)	0.009051488417123298	0.191784	0.19178	0.0734775	872	499476
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_ATHSCLE	Atherosclerosis, excluding cerebral and coronary sclerosis	IX Diseases of the circulatory system (I9_)	0.024640527449481447	0.03574	0.03574	0.0159057	19807	463106
+CURATED_PNMA8B_pG163S	19_46500649_C_T	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.027361506149019568	-0.0198649	-0.01986	0.00900362	65076	430194
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_PVT	Portal vein thrombosis	IX Diseases of the circulatory system (I9_)	0.02739491769607512	0.206664	0.20666	0.0936893	511	432223
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_MI_COMPLICATIONS	Complications following myocardial infarction	IX Diseases of the circulatory system (I9_)	0.028581827908241698	-0.268474	-0.26847	0.122635	301	416171
+CURATED_PNMA8B_pG163S	19_46500649_C_T	Q17_VACTREL	Vertebral, anorectal, cardiavascular, thracheoesophagial, renal and limb anomaly	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.028880186935140544	-0.0561712	-0.05617	0.0257062	6938	493410
+CURATED_PNMA8B_pG163S	19_46500649_C_T	RX_STATIN	Statin medication	IX Diseases of the circulatory system (I9_)	0.034152303402363	-0.0154464	-0.01545	0.00729202	183578	316770
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_VTE	Venous thromboembolism	IX Diseases of the circulatory system (I9_)	0.0373172816187414	-0.0281553	-0.02816	0.0135214	26333	474015
+CURATED_PNMA8B_pG163S	19_46500649_C_T	Q17_RENAL_AGENE_OTHER_REDUCT_DEFECTS_KIDNEY	Renal agenesis and other reduction defects of kidney	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.042118219151409585	-0.339911	-0.33991	0.16725	162	498180
+CURATED_PNMA8B_pG163S	19_46500649_C_T	C3_ADRENAL_GLAND_EXALLC	Malignant neoplasm of adrenal gland, excluding all cancers (controls excluding all cancers)	II Neoplasms, from cancer register (ICD-O-3)	0.04672077089030853	0.266325	0.26632	0.133911	242	378749
+CURATED_PNMA8B_pG163S	19_46500649_C_T	I9_HEARTFAIL	Heart failure, strict	IX Diseases of the circulatory system (I9_)	0.04755541763152084	0.0240538	0.02405	0.0121403	37653	462695
+CURATED_PNMA8B_pG163S	19_46500649_C_T	G6_SLEEPAPNO_INCLAVO	Sleep apnoea, including avohilmo	VI Diseases of the nervous system (G6_)	0.04803634994485858	-0.0181334	-0.01813	0.00917197	62722	437626
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CORATHER	Coronary atherosclerosis	IX Diseases of the circulatory system (I9_)	8.64012449011929e-08	-0.0392002	0.0392	0.00732273	63307	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_IHD	Ischaemic heart disease, wide definition	IX Diseases of the circulatory system (I9_)	5.0725927891205e-07	-0.0326369	0.03264	0.00649679	84088	416260
+LTR5_Hs_chr4_platelet	4_119337052_T_G	RX_STATIN	Statin medication	IX Diseases of the circulatory system (I9_)	2.8386379199852046e-06	-0.0242764	0.02428	0.00518488	183578	316770
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CHD	Major coronary heart disease event	IX Diseases of the circulatory system (I9_)	3.063867642017158e-05	-0.0310685	0.03107	0.00745287	56650	443698
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_REVASC	Coronary revascularization (ANGIO or CABG)	IX Diseases of the circulatory system (I9_)	3.137978762479023e-05	-0.0429088	0.04291	0.0103067	28800	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	K11_DIVERTIC	Diverticular disease of intestine	XI Diseases of the digestive system (K11_)	3.846626329951046e-05	-0.032901	0.0329	0.00799247	43138	394725
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CABG	Coronary artery bypass grafting	IX Diseases of the circulatory system (I9_)	0.00018575905797613878	-0.0534976	0.0535	0.0143132	13681	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_ANGINA	Angina pectoris	IX Diseases of the circulatory system (I9_)	0.00019194199303502544	-0.031236	0.03124	0.00837563	44588	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CVD_HARD	Hard cardiovascular diseases	Cardiometabolic endpoints	0.00020462561608878746	-0.0242235	0.02422	0.00652356	80527	419821
+LTR5_Hs_chr4_platelet	4_119337052_T_G	H7_EYELIDDIS	Other disorders of eyelid	VII Diseases of the eye and adnexa (H7_)	0.0002526620409755165	0.0400021	-0.04	0.0109309	20222	453930
+LTR5_Hs_chr4_platelet	4_119337052_T_G	O15_LABOUR_PELVIC_ABNORM	Obstructed labour due to maternal pelvic abnormality	XV Pregnancy, childbirth and the puerperium (O15_)	0.0003357530758874837	0.0680671	-0.06807	0.0189812	6313	214925
+LTR5_Hs_chr4_platelet	4_119337052_T_G	C3_COLORECTAL_EXALLC	Colorectal cancer, excluding all cancers (controls excluding all cancers)	II Neoplasms, from cancer register (ICD-O-3)	0.00041054427470345084	0.0504788	-0.05048	0.014287	11790	378749
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_ATHSCLE	Atherosclerosis, excluding cerebral and coronary sclerosis	IX Diseases of the circulatory system (I9_)	0.0006127312070871696	-0.0388978	0.0389	0.011354	19807	463106
+LTR5_Hs_chr4_platelet	4_119337052_T_G	K11_INTESTOTH	Other diseases of intestines	XI Diseases of the digestive system (K11_)	0.00075418866337636	-0.0180269	0.01803	0.00535068	105623	394725
+LTR5_Hs_chr4_platelet	4_119337052_T_G	POLYCYTVERA	Polycythaemia vera	Other, not yet classified endpoints (same as #MISC)	0.0008097295713234286	-0.146594	0.14659	0.0437666	1205	378022
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_MI_STRICT	Myocardial infarction, strict	IX Diseases of the circulatory system (I9_)	0.0027227640013141397	-0.0290977	0.0291	0.0097076	31666	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_ANGIO	Coronary angioplasty	IX Diseases of the circulatory system (I9_)	0.003385166231897869	-0.0364103	0.03641	0.012425	18248	416171
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CARDMYOOTH	Cardiomyopathy, other and unspecified	IX Diseases of the circulatory system (I9_)	0.004289137806591065	-0.0775726	0.07757	0.0271605	3122	375343
+LTR5_Hs_chr4_platelet	4_119337052_T_G	G6_SLEEPAPNO_INCLAVO	Sleep apnoea, including avohilmo	VI Diseases of the nervous system (G6_)	0.004793359476583401	-0.0183587	0.01836	0.00650879	62722	437626
+LTR5_Hs_chr4_platelet	4_119337052_T_G	F5_SLEEPWALKING	Sleepwalking [somnambulism]	V Mental and behavioural disorders (F5_)	0.006556015927566151	0.360491	-0.36049	0.132602	94	500254
+LTR5_Hs_chr4_platelet	4_119337052_T_G	G6_SLEEPAPNO	Sleep apnoea	VI Diseases of the nervous system (G6_)	0.013882254437521809	-0.0167049	0.0167	0.00678982	56885	441137
+LTR5_Hs_chr4_platelet	4_119337052_T_G	FG_CARDMYO	Cardiomyopathy (excluding other)	Cardiometabolic endpoints	0.015004792707957912	-0.0507121	0.05071	0.0208498	5351	394279
+LTR5_Hs_chr4_platelet	4_119337052_T_G	C_STROKE	STROKE	Comorbidities of Diabetes	0.018513988942052723	-0.0181339	0.01813	0.00769959	53492	360342
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_NONISCHCARDMYOP_STRICT	Nonischemic cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.026931466332157743	-0.0724714	0.07247	0.0327553	2108	413400
+LTR5_Hs_chr4_platelet	4_119337052_T_G	O15_PREECLAMPS_CHRONIC_HYPERT	Pre-eclampsia superimposed on chronic hypertension	XV Pregnancy, childbirth and the puerperium (O15_)	0.02717127387562569	0.231204	-0.2312	0.104662	204	259313
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CARDMYO	Cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.031462266107830046	-0.037686	0.03769	0.0175188	7649	375343
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_HYPTENSHD	Hypertensive Heart Disease	IX Diseases of the circulatory system (I9_)	0.03178044689932954	-0.0319745	0.03197	0.0148915	11728	345634
+LTR5_Hs_chr4_platelet	4_119337052_T_G	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	0.040280049909506725	-0.0126583	0.01266	0.00617218	82878	403489
+LTR5_Hs_chr4_platelet	4_119337052_T_G	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.04206588207288503	-0.012974	0.01297	0.00638213	65076	430194
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_STR_EMBOLIC	Embolic stroke	IX Diseases of the circulatory system (I9_)	0.04523660460994354	-0.0709465	0.07095	0.0354299	1808	453828
+LTR5_Hs_chr4_platelet	4_119337052_T_G	I9_CARDMYOINOTH	Cardiomyopathy in other diseases	IX Diseases of the circulatory system (I9_)	0.04750835576345234	0.22641	-0.22641	0.114248	172	375343
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_DISVEINLYMPH	Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified	IX Diseases of the circulatory system (I9_)	4.4458008034931485e-05	-0.0310968	0.0311	0.00761616	68125	432223
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	G6_DEGENOTH	Other and unspecified degenerative diseases of nervous system	VI Diseases of the nervous system (G6_)	0.0007078316862009282	0.201798	-0.2018	0.0595886	798	484548
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	N14_BARTHOCYS	Cyst of Bartholin Gland	XIV Diseases of the genitourinary system (N14_)	0.001190858058863417	-0.156091	0.15609	0.0481604	1428	250564
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	F5_SCHOLA	Specific development disorders of scholastic skills	V Mental and behavioural disorders (F5_)	0.002187711249456488	0.128823	-0.12882	0.0420509	1719	494829
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	CHRONNAS	Crohn's disease NAS	Gastrointestinal endpoints	0.0029966084511636143	-0.10548	0.10548	0.0355379	2602	476577
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	L12_URTICA_COLDHEAT	Urticaria due to cold and heat	XII Diseases of the skin and subcutaneous tissue (L12_)	0.003577914844426465	0.271905	-0.27191	0.0933367	297	482901
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	K11_INTESTOTH	Other diseases of intestines	XI Diseases of the digestive system (K11_)	0.0037785919934617976	-0.0183519	0.01835	0.0063368	105623	394725
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_VARICVE	Varicose veins	IX Diseases of the circulatory system (I9_)	0.004007651972145004	-0.0287705	0.02877	0.00999821	38467	432223
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	JOINTPAIN	Pain in joint	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.004215605864454299	-0.0278961	0.0279	0.00974857	39344	262404
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_VEINSOTH	Other disorders of veins	IX Diseases of the circulatory system (I9_)	0.004652003148614815	-0.0388599	0.03886	0.0137305	18090	432223
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	M13_ARTHROSIS_KNEE	Gonarthrosis	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0047882850901103105	0.0236576	-0.02366	0.00838643	61356	315115
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	CD2_BENIGN_DESCENDING_COLON	Benign neoplasm: Descending colon	II Neoplasms from hospital discharges (CD2_)	0.005624190208824072	-0.105057	0.10506	0.0379414	2286	498062
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_CABG	Coronary artery bypass grafting	IX Diseases of the circulatory system (I9_)	0.0057898858297881755	-0.0470416	0.04704	0.0170474	13681	416171
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	M13_INFBURSA	Infective bursitis	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.006210406103870444	0.144955	-0.14496	0.0529717	1042	357549
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	K11_ORAL	Diseases of oral cavity, salivary glands and jaws	XI Diseases of the digestive system (K11_)	0.006259937540624864	-0.0143298	0.01433	0.00524163	190088	310260
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_VTE	Venous thromboembolism	IX Diseases of the circulatory system (I9_)	0.008110170789940046	-0.0302788	0.03028	0.011437	26333	474015
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	E4_LIPOPROT	Disorders of lipoprotein metabolism and other lipidaemias	IV Endocrine, nutritional and metabolic diseases (E4_)	0.009461282280575089	-0.0212444	0.02124	0.00818692	59366	420066
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	Q17_RENAL_AGENE_OTHER_REDUCT_DEFECTS_KIDNEY	Renal agenesis and other reduction defects of kidney	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.01788957404352188	0.329301	-0.3293	0.139069	162	498180
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	FG_CVD	Cardiovascular diseases (excluding rheumatic etc)	Cardiometabolic endpoints	0.025139694743502108	-0.0137714	0.01377	0.00615	247538	252810
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	E4_HYPERCHOL	Pure hypercholesterolaemia	IV Endocrine, nutritional and metabolic diseases (E4_)	0.02583747087012013	-0.0207777	0.02078	0.00932302	42985	420066
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	F5_PSYCHDEVOTH	Other and unspecified disorders of psychological development	V Mental and behavioural disorders (F5_)	0.03128959918963571	-0.193954	0.19395	0.09007	394	494829
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	T1D_STRICT2	Type 1 diabetes, strict definition, subgroup 2	Diabetes endpoints	0.0327280402047835	-0.38473	0.38473	0.180167	100	398397
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	F5_SLEEPWAKE	Disorder of the sleep-wake schedule	V Mental and behavioural disorders (F5_)	0.03554184757299676	0.148082	-0.14808	0.0704438	633	490763
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	I9_HYPTENSPOR	Hypertension, portal	IX Diseases of the circulatory system (I9_)	0.03606284622434496	-0.377078	0.37708	0.179885	98	494803
+HERVE_LTR2_chr3_CFAP91	3_119699684_C_A	E4_LIPOPROTNAS	Disorder of lipoprotein metabolism, unspecified	IV Endocrine, nutritional and metabolic diseases (E4_)	0.0418697145437062	-0.0496805	0.04968	0.0244153	5471	420066
+HML2_19q13_12_ZNF585A	19_37101326_T_C	HEIGHT_IRN	Height, inverse-rank normalized	Quantitative endpoints	8.132049246541525e-24	-0.0156177	0.01562	0.00155214	364629	0
+HML2_19q13_12_ZNF585A	19_37101326_T_C	CD2_BENIGN_LEIOMYOMA_UTERI	Leiomyoma of uterus	II Neoplasms from hospital discharges (CD2_)	5.589204499447229e-05	0.0316196	-0.03162	0.007847	42107	239957
+HML2_19q13_12_ZNF585A	19_37101326_T_C	I9_VHD	Valvular heart disease excluding rheumatic fever	IX Diseases of the circulatory system (I9_)	0.00040697712548535327	-0.0325793	0.03258	0.00921485	28602	375343
+HML2_19q13_12_ZNF585A	19_37101326_T_C	M13_PATELLARTEND	Patellar tendinitis	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0005042547524505844	0.187219	-0.18722	0.053822	671	353224
+HML2_19q13_12_ZNF585A	19_37101326_T_C	N14_VAGINITIS	Vaginitis/vulvovaginitis/vulvitis/abscess of vulva	XIV Diseases of the genitourinary system (N14_)	0.0006614849992926182	-0.0575305	0.05753	0.0168956	7279	250564
+HML2_19q13_12_ZNF585A	19_37101326_T_C	O15_LABOUR_FETAL_STRESS	Labour and delivery complicated by fetal stress [distress]	XV Pregnancy, childbirth and the puerperium (O15_)	0.0006709961062630133	0.0461667	-0.04617	0.0135738	12168	214925
+HML2_19q13_12_ZNF585A	19_37101326_T_C	ST19_FRACT_RIBS_STERNUM_THORACIC_SPINE	Fracture of rib(s), sternum and thoracic spine	XIX Injury, poisoning and certain other consequences of external causes (ST19_)	0.0007632204526489972	0.042585	-0.04258	0.0126523	12995	478997
+HML2_19q13_12_ZNF585A	19_37101326_T_C	H7_VITRBODYGLOBE	Disorders of vitreous body	VII Diseases of the eye and adnexa (H7_)	0.0008560122899896157	-0.0333133	0.03331	0.00999195	21499	478098
+HML2_19q13_12_ZNF585A	19_37101326_T_C	CD2_BENIGN_CONNSOFT_TRUNK	Benign neoplasm: Connective and other soft tissue of trunk, unspecified	II Neoplasms from hospital discharges (CD2_)	0.0014358200050677088	0.291235	-0.29124	0.091372	215	500133
+HML2_19q13_12_ZNF585A	19_37101326_T_C	H7_VITROTH	Other and unspecified disorders of vitreous body	VII Diseases of the eye and adnexa (H7_)	0.001795560322550648	-0.0346773	0.03468	0.011107	17224	478098
+HML2_19q13_12_ZNF585A	19_37101326_T_C	E4_HYPERLIPMIX	Mixed hyperlipidaemia	IV Endocrine, nutritional and metabolic diseases (E4_)	0.002953724599845989	0.1086	-0.1086	0.0365349	1495	420066
+HML2_19q13_12_ZNF585A	19_37101326_T_C	Q17_LVOTO_BROAD	Left ventricular outflow tract obstruction (LVOTO), broad definition	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.003455492860525955	-0.0666469	0.06665	0.022793	3879	496469
+HML2_19q13_12_ZNF585A	19_37101326_T_C	K11_DULC	Duodenal ulcer	XI Diseases of the digestive system (K11_)	0.0038210260630324937	0.0612033	-0.0612	0.0211588	4590	423785
+HML2_19q13_12_ZNF585A	19_37101326_T_C	CD2_BENIGN_SALIVARY	Benign neoplasm of major salivary glands	II Neoplasms from hospital discharges (CD2_)	0.0038331869417669753	0.0671258	-0.06713	0.0232143	3739	496609
+HML2_19q13_12_ZNF585A	19_37101326_T_C	L12_PAPULOSQUONAS	Other and unspecified papulosquamous disorders	XII Diseases of the skin and subcutaneous tissue (L12_)	0.0042963534256987	0.269758	-0.26976	0.0944681	201	482181
+HML2_19q13_12_ZNF585A	19_37101326_T_C	G6_SLEEPAPNO	Sleep apnoea	VI Diseases of the nervous system (G6_)	0.004806511657854952	0.0180862	-0.01809	0.00641416	56885	441137
+HML2_19q13_12_ZNF585A	19_37101326_T_C	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.0066862098035459176	0.0163569	-0.01636	0.00603113	65076	430194
+HML2_19q13_12_ZNF585A	19_37101326_T_C	RX_STATIN	Statin medication	IX Diseases of the circulatory system (I9_)	0.00772164800111399	-0.0130159	0.01302	0.00488583	183578	316770
+HML2_19q13_12_ZNF585A	19_37101326_T_C	G6_SLEEPAPNO_INCLAVO	Sleep apnoea, including avohilmo	VI Diseases of the nervous system (G6_)	0.010008753652440527	0.0158193	-0.01582	0.00614216	62722	437626
+HML2_19q13_12_ZNF585A	19_37101326_T_C	CARDIOMYOPATHY_DRUGS_OTHER_EXTER_AGENTS	Cardiomyopathy due to drugs and other external agents	IX Diseases of the circulatory system (I9_)	0.012633974616552664	0.422105	-0.42211	0.169253	69	500279
+HML2_19q13_12_ZNF585A	19_37101326_T_C	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	0.016766406832763578	-0.0139668	0.01397	0.00583946	82878	403489
+HML2_19q13_12_ZNF585A	19_37101326_T_C	T1D_STRICT2	Type 1 diabetes, strict definition, subgroup 2	Diabetes endpoints	0.017685608216421622	-0.340997	0.341	0.143751	100	398397
+HML2_19q13_12_ZNF585A	19_37101326_T_C	I9_STENOSIS	Occlusion and stenosis of arteries, not leading to stroke	IX Diseases of the circulatory system (I9_)	0.01850759554097505	0.145737	-0.14574	0.0618763	529	453828
+HML2_19q13_12_ZNF585A	19_37101326_T_C	KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	Diabetes endpoints	0.0198006752050364	-0.0139074	0.01391	0.00596857	77557	403479
+HML2_19q13_12_ZNF585A	19_37101326_T_C	O15_GESTAT_HYPERT	Gestational [pregnancy-induced] hypertension	XV Pregnancy, childbirth and the puerperium (O15_)	0.03069870107671435	-0.028695	0.02869	0.0132789	12050	259313
+HML2_19q13_12_ZNF585A	19_37101326_T_C	O15_HYPTENSPREG	Pregnancy hypertension	XV Pregnancy, childbirth and the puerperium (O15_)	0.04024204107422674	-0.0212836	0.02128	0.0103759	20405	261659
+HML2_19q13_12_ZNF585A	19_37101326_T_C	I9_HYPTENSHD	Hypertensive Heart Disease	IX Diseases of the circulatory system (I9_)	0.04357726805652075	-0.0284265	0.02843	0.0140855	11728	345634
+HML2_19q13_12_ZNF585A	19_37101326_T_C	RX_ANTIHYP	Antihypertensive medication - note that there are other indications	Drug purchase endpoints	0.04496348863662483	-0.00958965	0.00959	0.00478288	273281	227067
+HML2_19q13_12_ZNF585A	19_37101326_T_C	N14_RENFAIL	Renal failure	XIV Diseases of the genitourinary system (N14_)	0.046035196365825946	-0.0208571	0.02086	0.0104543	19900	480448
+HML2_SCAN_00008_DDX55	12_123573462_G_A	COPD_EARLY	Early onset COPD	COPD and related endpoints	0.00013696197186808038	-0.101153	-0.10115	0.0265244	9491	477322
+HML2_SCAN_00008_DDX55	12_123573462_G_A	SMOKING_DEPEND	Smoking dependency	V Mental and behavioural disorders (F5_)	0.00020611519047025943	-0.169505	-0.1695	0.0456715	3200	495423
+HML2_SCAN_00008_DDX55	12_123573462_G_A	ALCOPANCCHRON	Alcohol-induced chronic pancreatitis	Alcohol related diseases	0.0014840550120814103	-0.171055	-0.17106	0.0538284	2400	497948
+HML2_SCAN_00008_DDX55	12_123573462_G_A	G6_MERALGIA	Meralgia paraesthetica	VI Diseases of the nervous system (G6_)	0.001514781526332852	-0.242898	-0.2429	0.0765797	1194	435371
+HML2_SCAN_00008_DDX55	12_123573462_G_A	AB1_LATE_SYPHILIS	Late syphilis	I Certain infectious and parasitic diseases (AB1_)	0.0020127507632403943	-0.396129	-0.39613	0.128266	431	485458
+HML2_SCAN_00008_DDX55	12_123573462_G_A	TBC_RESP	Respiratory tuberculosis	I Certain infectious and parasitic diseases (AB1_)	0.0024282869170389578	-0.166089	-0.16609	0.0547762	2226	497387
+HML2_SCAN_00008_DDX55	12_123573462_G_A	G6_PARKINSON	Parkinson's disease	VI Diseases of the nervous system (G6_)	0.0025421431362049373	-0.102386	-0.10239	0.033922	5861	494487
+HML2_SCAN_00008_DDX55	12_123573462_G_A	HYPOTE_DRUGS	Hypotension due to drugs	IX Diseases of the circulatory system (I9_)	0.003018491797277449	0.309892	0.30989	0.104487	460	499888
+HML2_SCAN_00008_DDX55	12_123573462_G_A	H8_PINNADIS	Noninfective disorders of pinna	VIII Diseases of the ear and mastoid process (H8_)	0.003209149873791094	0.627703	0.6277	0.213	75	485292
+HML2_SCAN_00008_DDX55	12_123573462_G_A	CD2_TNK_LYMPHOMA_EXALLC	Mature T/NK-cell lymphomas, hilmo (controls excluding all cancers)	II Neoplasms from hospital discharges (CD2_)	0.0036653039930951313	-0.368812	-0.36881	0.126931	440	378749
+HML2_SCAN_00008_DDX55	12_123573462_G_A	J10_VOCALLARYNX	Diseases of vocal cords and larynx+other diseases of upper respiratory tract, no elsewhere classified	X Diseases of the respiratory system (J10_)	0.0039041815070661634	-0.0458058	-0.04581	0.0158728	26923	371520
+HML2_SCAN_00008_DDX55	12_123573462_G_A	NEURODEGOTH	Other degenerative diseases of the nervous system	Comorbidities of Gastrointestinal endpoints	0.0062535985751884775	0.0535557	0.05356	0.0195875	19083	272129
+HML2_SCAN_00008_DDX55	12_123573462_G_A	AB1_TUBERCULOSIS	Tuberculosis, wide	I Certain infectious and parasitic diseases (AB1_)	0.006315242038247945	-0.12689	-0.12689	0.0464638	3063	497285
+HML2_SCAN_00008_DDX55	12_123573462_G_A	L12_ATOPIC	Atopic dermatitis	XII Diseases of the skin and subcutaneous tissue (L12_)	0.006367661960656761	-0.0408619	-0.04086	0.0149775	31245	432874
+HML2_SCAN_00008_DDX55	12_123573462_G_A	CD2_BENIGN_VAGINA	Benign neoplasm: Vulva	II Neoplasms from hospital discharges (CD2_)	0.006559639917109855	0.228943	0.22894	0.0842196	731	281333
+HML2_SCAN_00008_DDX55	12_123573462_G_A	O15_EXIST_HYPERT_COMPLIC	Pre-existing hypertension complicating pregnancy, childbirth and the puerperium	XV Pregnancy, childbirth and the puerperium (O15_)	0.00859923861326793	0.115164	0.11516	0.0438289	3174	259313
+HML2_SCAN_00008_DDX55	12_123573462_G_A	O15_PREECLAMPS_CHRONIC_HYPERT	Pre-eclampsia superimposed on chronic hypertension	XV Pregnancy, childbirth and the puerperium (O15_)	0.01051090231716093	0.455878	0.45588	0.178178	204	259313
+HML2_SCAN_00008_DDX55	12_123573462_G_A	PHLEBI_THROMBOP_OTHER_DEEP_VESSE_LOWER_EXTREMITI	Phlebitis and thrombophlebitis of other deep vessels of lower extremities, drug-induced	IX Diseases of the circulatory system (I9_)	0.011607000415833957	0.600962	0.60096	0.238111	112	500236
+HML2_SCAN_00008_DDX55	12_123573462_G_A	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.025575256615241276	-0.0235807	-0.02358	0.010562	65076	430194
+HML2_SCAN_00008_DDX55	12_123573462_G_A	G6_SLEEPAPNO	Sleep apnoea	VI Diseases of the nervous system (G6_)	0.04139043588458342	-0.0228875	-0.02289	0.0112216	56885	441137
+HML2_SCAN_00008_DDX55	12_123573462_G_A	I9_STENOSIS	Occlusion and stenosis of arteries, not leading to stroke	IX Diseases of the circulatory system (I9_)	0.043177749261555924	-0.219048	-0.21905	0.108333	529	453828
+HML2_SCAN_00008_DDX55	12_123573462_G_A	N14_ACUTERENFAIL	Acute renal failure	XIV Diseases of the genitourinary system (N14_)	0.047501792694917055	0.0541106	0.05411	0.0273038	8383	480448
+HML2_SCAN_00008_DDX55	12_123573462_G_A	I9_CARDMYOALC	Alcoholic cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.04862280396601386	-0.38439	-0.38439	0.194936	165	492699
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	BRONCHITIS	Bronchitis	Asthma and related endpoints	5.0260869788932884e-05	0.0322349	-0.03223	0.00795057	77621	422727
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	J10_BRONCHITIS	Acute bronchitis	X Diseases of the respiratory system (J10_)	6.314951217300876e-05	0.0568862	-0.05689	0.014219	20762	471806
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	J10_INFLUENZA	All influenza	X Diseases of the respiratory system (J10_)	7.124920125270052e-05	0.0750035	-0.075	0.0188827	11558	415538
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	H7_GLAUCNAS	Other and unspecified glaucoma	VII Diseases of the eye and adnexa (H7_)	9.038367588100975e-05	-0.164768	0.16477	0.0420857	2505	473757
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	COPD_EARLY	Early onset COPD	COPD and related endpoints	0.00028683358434458374	0.0752379	-0.07524	0.0207444	9491	477322
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	G6_MONOOTHUNS	Other and unspecified mononeuropathies, also in other diseases	VI Diseases of the nervous system (G6_)	0.0004095434646443952	0.204048	-0.20405	0.0577409	1098	435371
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	T2D_WIDE	Type 2 diabetes, wide definition	Diabetes endpoints	0.0006403980487749878	0.0337644	-0.03376	0.00989027	55418	405261
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	PULM_INFECTIONS	COPD/asthma/ILD related infections	Interstitial lung disease endpoints	0.0006724964560233361	0.0210249	-0.02102	0.00618279	162180	338168
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	J10_LOWERINF	Other acute lower respiratory infections	X Diseases of the respiratory system (J10_)	0.0008418214740797195	0.0409752	-0.04098	0.0122729	28542	471806
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	E4_MG_MET	Disorders of magnesium metabolism	IV Endocrine, nutritional and metabolic diseases (E4_)	0.0012463499482727213	0.374938	-0.37494	0.11615	230	420066
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	J10_CHRONTONSADEN	Chronic diseases of tonsils and adenoids	X Diseases of the respiratory system (J10_)	0.0016138010734138488	0.0290745	-0.02907	0.00922004	59700	371520
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	F5_MOOD	Mood [affective] disorders	V Mental and behavioural disorders (F5_)	0.0017221857841141785	0.027433	-0.02743	0.00875231	65517	434831
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	M13_TENDONCONTRACT	Oher contracture of tendon (sheath)	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0017899050774010795	0.464616	-0.46462	0.14877	125	357549
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	M13_ANKYLOSISJOINT	Ankylosis of joint	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.0019019539604423078	-0.478844	0.47884	0.154211	197	315115
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	G6_POLYOTHUNS	Other and unspecified polyneuropathies, also in other diseases	VI Diseases of the nervous system (G6_)	0.0026707915898600857	0.0697627	-0.06976	0.0232288	7512	491583
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	C3_KIDNEY_CHROMOPHOBE_EXALLC	Chromophobe cell carcinoma of kidney, excluding all cancers (controls excluding all cancers)	II Neoplasms, from cancer register (ICD-O-3)	0.0031827314821707823	0.406455	-0.40646	0.137804	153	378749
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	GEST_DIABETES	Gestational diabetes (for exclusion)	Diabetes endpoints	0.004745150594812158	0.0441195	-0.04412	0.0156239	18581	263483
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	RX_STATIN	Statin medication	IX Diseases of the circulatory system (I9_)	0.010987528131180707	0.0178651	-0.01787	0.00702493	183578	316770
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	0.011355074815149184	0.0211292	-0.02113	0.00834626	82878	403489
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	G6_SLEEPDISOTH	Other sleep disorders	VI Diseases of the nervous system (G6_)	0.03339258191428233	0.0636678	-0.06367	0.0299285	4625	374605
+POLYLTR_LTR36_chr18_DLGAP1	18_4811946_A_C	KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	Diabetes endpoints	0.04304374005616444	0.0172757	-0.01728	0.00853841	77557	403479
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	BMI_IRN	Body-mass index, inverse-rank normalized	Quantitative endpoints	2.501266692674596e-07	0.015373	-0.01537	0.00298065	362327	0
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	WEIGHT_IRN	Weight, inverse-rank normalized	Quantitative endpoints	8.44150729275372e-07	0.0136944	-0.01369	0.00278066	370087	0
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	ASTHMA_OBESITY	Obesity related asthma	Comorbidities of Asthma	2.2812348626082848e-06	0.0770171	-0.07702	0.0162938	15107	441248
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	J10_ASTHMACOPDKELA	Asthma/COPD (KELA code 203)	X Diseases of the respiratory system (J10_)	2.5156487372558486e-06	0.0406572	-0.04066	0.00863786	59317	409070
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_OBESITY	Obesity	IV Endocrine, nutritional and metabolic diseases (E4_)	7.33803873638202e-06	0.0513691	-0.05137	0.011457	31499	468693
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_HYTHY_AI_STRICT	Hypothyroidism, strict autoimmune	IV Endocrine, nutritional and metabolic diseases (E4_)	1.1044854524342631e-05	0.0409861	-0.04099	0.00932428	54752	362639
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	J10_ASTHMA_MAIN_EXMORE	Asthma (only as main-diagnosis) (more control exclusions)	X Diseases of the respiratory system (J10_)	2.4852495280683123e-05	0.0414489	-0.04145	0.00983101	47300	259839
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_THYROID	Disorders of the thyroid gland	IV Endocrine, nutritional and metabolic diseases (E4_)	4.1160439178356726e-05	0.0326361	-0.03264	0.00795835	76140	424208
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_OBESITYCAL	Obesity due to excess calories	IV Endocrine, nutritional and metabolic diseases (E4_)	5.506301655988066e-05	0.0541568	-0.05416	0.0134283	22389	468849
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	6.199975880723254e-05	0.0319118	-0.03191	0.00796785	82878	403489
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	J10_LOWCHRON	Chronic lower respiratory diseases	X Diseases of the respiratory system (J10_)	7.014714502110598e-05	0.0285664	-0.02857	0.0071851	91278	409070
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_OBESITYNAS	Obesity, other/unspecified	IV Endocrine, nutritional and metabolic diseases (E4_)	0.00011778229165381878	0.061075	-0.06107	0.0158608	15896	468849
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	I9_HYPTENS	Hypertension	IX Diseases of the circulatory system (I9_)	0.00012133888504649774	0.0263313	-0.02633	0.00685102	154630	345634
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	J10_ASTHMA_EXMORE	Asthma (more control exclusions)	X Diseases of the respiratory system (J10_)	0.00015570408259018371	0.0339506	-0.03395	0.00897739	59100	259839
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	PRIM_KNEEARTHROSIS	Primary gonarthrosis, bilateral	Rheuma endpoints	0.0002567674688794106	0.0489315	-0.04893	0.013386	23582	438992
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	RX_ANTIHYP	Antihypertensive medication - note that there are other indications	Drug purchase endpoints	0.00047431843019761467	0.0227273	-0.02273	0.00650308	273281	227067
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	I9_HYPTENSESS	Hypertension, essential	IX Diseases of the circulatory system (I9_)	0.0005977643353599856	0.0247174	-0.02472	0.00720072	132515	345634
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	T2D_WIDE	Type 2 diabetes, wide definition	Diabetes endpoints	0.002035541682468616	0.0292886	-0.02929	0.00949389	55418	405261
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	FG_CVD	Cardiovascular diseases (excluding rheumatic etc)	Cardiometabolic endpoints	0.003972464273006317	0.0193042	-0.0193	0.00670204	247538	252810
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	F5_PSYCHDEV	Disorders of psychological development	V Mental and behavioural disorders (F5_)	0.00407464709050203	0.0783215	-0.07832	0.0272676	5519	494829
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_LIPOPROT	Disorders of lipoprotein metabolism and other lipidaemias	IV Endocrine, nutritional and metabolic diseases (E4_)	0.008643308216043682	0.0233977	-0.0234	0.00891053	59366	420066
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	Diabetes endpoints	0.01038364901949163	0.0207871	-0.02079	0.00811113	77557	403479
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	G6_SLEEPAPNO	Sleep apnoea	VI Diseases of the nervous system (G6_)	0.012276370869326059	0.0218596	-0.02186	0.00872956	56885	441137
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	I9_HEARTFAIL	Heart failure, strict	IX Diseases of the circulatory system (I9_)	0.013367494066504868	0.0274272	-0.02743	0.011087	37653	462695
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	T1D_EARLY	Type1 diabetes, definitions combined, early onset	Diabetes endpoints	0.013934134555500891	-0.0887883	0.08879	0.0361081	3051	497297
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	I9_STR	Stroke, excluding SAH	IX Diseases of the circulatory system (I9_)	0.01495581209377908	0.0275441	-0.02754	0.0113189	34110	450023
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	GEST_DIABETES	Gestational diabetes (for exclusion)	Diabetes endpoints	0.017283432585489675	0.0356839	-0.03568	0.0149893	18581	263483
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	I9_HEARTFAIL_AND_OVERWEIGHT	Heart failure and bmi 25plus	Cardiometabolic endpoints	0.018872090043023804	0.0341061	-0.03411	0.0145253	22965	206576
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	G6_SLEEPAPNO_INCLAVO	Sleep apnoea, including avohilmo	VI Diseases of the nervous system (G6_)	0.019136830049427574	0.0195809	-0.01958	0.00835772	62722	437626
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	SLEEP	Sleep disorders (combined)	Neurological endpoints	0.042050387283628386	0.0166941	-0.01669	0.00821146	65076	430194
+POLYLTR_MLT1A1_chr2_LY75	2_159977924_T_C	E4_LIPOPROTNAS	Disorder of lipoprotein metabolism, unspecified	IV Endocrine, nutritional and metabolic diseases (E4_)	0.042492276617674636	0.0539495	-0.05395	0.0265936	5471	420066
+HML2_SCAN_00020_chr6	6_160839937_A_G	O15_LABOUR_MALPOS	Obstructed labour due to malposition and malpresentation of fetus	XV Pregnancy, childbirth and the puerperium (O15_)	0.00020878533945771396	0.0533465	0.05335	0.0143863	10484	214925
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_HYPTENSESS	Hypertension, essential	IX Diseases of the circulatory system (I9_)	0.00031377620060719935	0.0191428	0.01914	0.00531206	132515	345634
+HML2_SCAN_00020_chr6	6_160839937_A_G	ANTIDEPRESSANTS	Depression medications	Comorbidities of Neurological endpoints	0.0008078486433717991	0.02107	0.02107	0.00628936	149403	111976
+HML2_SCAN_00020_chr6	6_160839937_A_G	PHLEBI_THROMBOP_LOWER_EXTREMITI_UNSPE	Phlebitis and thrombophlebitis of lower extremities, unspecified, drug-induced	IX Diseases of the circulatory system (I9_)	0.0012448585313786162	0.25591	0.25591	0.0792685	306	500042
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_HYPTENS	Hypertension	IX Diseases of the circulatory system (I9_)	0.0015806291975100258	0.0159676	0.01597	0.00505389	154630	345634
+HML2_SCAN_00020_chr6	6_160839937_A_G	Q17_CONGEN_MALFO_TRACHEA_BRONCHUS	Congenital malformations of trachea and bronchus	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.0021123214052899495	0.241146	0.24115	0.078448	313	499763
+HML2_SCAN_00020_chr6	6_160839937_A_G	T2D_WIDE	Type 2 diabetes, wide definition	Diabetes endpoints	0.0026399153423578366	0.0210523	0.02105	0.00700149	55418	405261
+HML2_SCAN_00020_chr6	6_160839937_A_G	RX_CODEINE_TRAMADOL	Codeine or tramadol medication	Drug purchase endpoints	0.004211918897041062	0.0155959	0.0156	0.00544962	84151	416197
+HML2_SCAN_00020_chr6	6_160839937_A_G	E4_GRAVES_STRICT	Graves disease, strict definition	IV Endocrine, nutritional and metabolic diseases (E4_)	0.004357425794945275	0.0649677	0.06497	0.0227872	3962	496386
+HML2_SCAN_00020_chr6	6_160839937_A_G	M13_ROTATORCUFF	Rotator cuff syndrome	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.00445820464474831	0.0236656	0.02367	0.00832189	33117	357549
+HML2_SCAN_00020_chr6	6_160839937_A_G	M13_BIOMECHLESIO	Biomechanical lesions, not elsewhere classified	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.005174280877540814	-0.0956486	-0.09565	0.0342093	1707	494616
+HML2_SCAN_00020_chr6	6_160839937_A_G	H8_MIDDLEMASTOID	Diseases of middle ear and mastoid	VIII Diseases of the ear and mastoid process (H8_)	0.005418636274368699	-0.0224729	-0.02247	0.00808076	35194	465154
+HML2_SCAN_00020_chr6	6_160839937_A_G	AB1_VIRAL_SKIN_NOS	Other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified	I Certain infectious and parasitic diseases (AB1_)	0.005428002012401646	-0.10339	-0.10339	0.0371844	1449	480316
+HML2_SCAN_00020_chr6	6_160839937_A_G	CD2_BENIGN_FEMALE_GEN_OTH	Benign neoplasm of other and unspecified female genital organs	II Neoplasms from hospital discharges (CD2_)	0.005542299616199965	-0.0992917	-0.09929	0.0357976	1568	280496
+HML2_SCAN_00020_chr6	6_160839937_A_G	G6_DISSOTH	Other acute disseminated demyelination	VI Diseases of the nervous system (G6_)	0.005671004605727213	-0.200535	-0.20053	0.0724943	358	496860
+HML2_SCAN_00020_chr6	6_160839937_A_G	F5_SLEEPWAKE	Disorder of the sleep-wake schedule	V Mental and behavioural disorders (F5_)	0.00589576276546692	0.154176	0.15418	0.0559922	633	490763
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_HYPTENSEC	Secondary hypertension	IX Diseases of the circulatory system (I9_)	0.010150092497959364	0.0644622	0.06446	0.025076	3388	252810
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_CARDMSEC	Cardiomyopathies, Secondary/extrinsic	IX Diseases of the circulatory system (I9_)	0.011248121529401143	0.244223	0.24422	0.0963447	219	375343
+HML2_SCAN_00020_chr6	6_160839937_A_G	KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	Diabetes endpoints	0.013788912001087667	0.0147346	0.01473	0.00598307	77557	403479
+HML2_SCAN_00020_chr6	6_160839937_A_G	T2D	Type 2 diabetes, definitions combined	Diabetes endpoints	0.018087144157627917	0.0138802	0.01388	0.00587191	82878	403489
+HML2_SCAN_00020_chr6	6_160839937_A_G	N14_CALCUKIDUR	Calculus of kidney and ureter	XIV Diseases of the genitourinary system (N14_)	0.021563040569713463	0.0292845	0.02928	0.0127436	12999	486185
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_MI_COMPLICATIONS	Complications following myocardial infarction	IX Diseases of the circulatory system (I9_)	0.02339160383286521	0.18854	0.18854	0.083168	301	416171
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_PVT	Portal vein thrombosis	IX Diseases of the circulatory system (I9_)	0.024044181631437376	0.142311	0.14231	0.0630691	511	432223
+HML2_SCAN_00020_chr6	6_160839937_A_G	FG_CVD	Cardiovascular diseases (excluding rheumatic etc)	Cardiometabolic endpoints	0.02760832126546539	0.0109053	0.01091	0.00495063	247538	252810
+HML2_SCAN_00020_chr6	6_160839937_A_G	PHLEBI_THROMBOP_OTHER_DEEP_VESSE_LOWER_EXTREMITI	Phlebitis and thrombophlebitis of other deep vessels of lower extremities, drug-induced	IX Diseases of the circulatory system (I9_)	0.03394376405782553	-0.284858	-0.28486	0.13432	112	500236
+HML2_SCAN_00020_chr6	6_160839937_A_G	I9_NONISCHCARDMYOP_STRICT	Nonischemic cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.03920757663495558	0.0644322	0.06443	0.0312474	2108	413400
+HML2_SCAN_00020_chr6	6_160839937_A_G	O15_MATERN_HYPERT_UNS	Unspecified maternal hypertension	XV Pregnancy, childbirth and the puerperium (O15_)	0.0463030927418673	-0.137768	-0.13777	0.069139	426	259313
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	H8_HL_CON_NAS	Conductive hearing loss, unspecified	VIII Diseases of the ear and mastoid process (H8_)	5.856659832561358e-05	0.393581	-0.39358	0.097942	3255	437331
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	I9_CVD_HARD	Hard cardiovascular diseases	Cardiometabolic endpoints	0.0007104442440577514	-0.0955622	0.09556	0.0282268	80527	419821
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	K11_OTHPERITON	Other diseases of peritoneum	XI Diseases of the digestive system (K11_)	0.000989486788643063	0.443873	-0.44387	0.134773	1641	496343
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	Q17_UNDES_TESTICLE	Undescended testicle	XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)	0.0014882983490537847	0.817571	-0.81757	0.257344	370	217599
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	L12_ATROPHICSKIN	Atrophic disorders of skin	XII Diseases of the skin and subcutaneous tissue (L12_)	0.001542517145378999	-0.290429	0.29043	0.0917176	5786	465673
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	RX_RHEUMA_BIOLOGICAL	Biological medication for rheuma	Drug purchase endpoints	0.0015931255399257707	-0.266362	0.26636	0.0843677	6733	493615
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	K11_OTHINT	Other diseases of intestine	XI Diseases of the digestive system (K11_)	0.0016213993702435805	0.267079	-0.26708	0.0847322	4877	394725
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	H8_HL_NAS	Other specified/unspecified hearing loss	VIII Diseases of the ear and mastoid process (H8_)	0.0016344061958912855	0.321184	-0.32118	0.101973	3150	437331
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	CD2_BENIGN_EYE	Benign neoplasm of eye and adnexa	II Neoplasms from hospital discharges (CD2_)	0.002036057318639914	-0.35727	0.35727	0.115812	3735	496613
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	E4_THYTOXGOITMULT	Thyrotoxicosis with toxic multinodular goitre	IV Endocrine, nutritional and metabolic diseases (E4_)	0.002208258953591908	0.37658	-0.37658	0.123038	2149	489345
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	H7_CONVERGINSUFF	Convergence insufficiency and excess	VII Diseases of the eye and adnexa (H7_)	0.0022323382461972197	0.645823	-0.64582	0.21123	515	476776
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	CD2_BENIGN_LARYNX	Benign neoplasm: Larynx	II Neoplasms from hospital discharges (CD2_)	0.002920855014605006	0.473842	-0.47384	0.159224	1152	499196
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	AB1_MUMPS	Mumps	I Certain infectious and parasitic diseases (AB1_)	0.003036267283660946	-0.750528	0.75053	0.253211	995	486087
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	M13_GANGLION	Ganglion	XIII Diseases of the musculoskeletal system and connective tissue (M13_)	0.003077372014426114	0.17906	-0.17906	0.0604952	10146	357549
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	JUVEN_ARTHR	Juvenile arthritis (FINNGEN)	Rheuma endpoints	0.00329905837338776	-0.490713	0.49071	0.167	1994	374317
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	I9_CHD	Major coronary heart disease event	IX Diseases of the circulatory system (I9_)	0.007826363228017384	-0.0858046	0.0858	0.0322638	56650	443698
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	I9_PHLETHROM	Phlebitis and thrombophlebitis (not including DVT)	IX Diseases of the circulatory system (I9_)	0.0101798176828355	0.161214	-0.16121	0.0627376	9750	432223
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	C_STROKE	STROKE	Comorbidities of Diabetes	0.014606965381866918	-0.0802424	0.08024	0.0328595	53492	360342
+POLYLTR_LTR5_Hs_chr11_FOLR1	11_72163906_A_G	I9_CARDMYOALC	Alcoholic cardiomyopathy	IX Diseases of the circulatory system (I9_)	0.04417433292875401	-1.0187	1.0187	0.506206	165	492699

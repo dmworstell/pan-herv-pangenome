@@ -37,10 +37,11 @@ pan-herv-pangenome/
 │   ├── reference_build_summary.json
 │   ├── MD5SUMS
 │   └── SHA256SUMS
-├── figures/                                           # 6 publication-grade 300-DPI figures (figR1, figR2, fig1-fig4)
+├── figures/                                           # 7 publication-grade 300-DPI figures (figR1, figR2, fig1-fig5)
+├── validation_20261212/                               # Public biobank PheWAS, trans-ancestry CS LD, GTEx peak & GCTA-COJO tables
 ├── pan_herv/                                          # Modular Python package (catalog, extraction, discovery, orfs, functional, release)
 ├── slurm/                                             # Reproducible SLURM cluster workflows
-├── tests/                                             # 90 automated unit tests
+├── tests/                                             # 94 automated unit tests (including GCTA-COJO exact OLS verification)
 ├── SCHEMA_DATA_DICTIONARY.md                          # Column dictionary & statistical definitions
 ├── CITATION.cff
 ├── LICENSE                                            # MIT License (code)
@@ -92,11 +93,14 @@ cd reference_v1.0 && shasum -a 256 -c SHA256SUMS
 
 ---
 
-## Key Mechanistic Highlights (`figures/fig1`–`fig4`)
+## Key Mechanistic Highlights (`figures/fig1`–`fig5`)
 
 - **Opposing Cis-Epigenetic Polarity (`figures/fig1_epigenetic_polarity_127sololtr.png`):** Across all 127 sequence-verified canonical solo-LTRs, `9/10` measurable non-zero HML-2 `LTR5_Hs` solo-LTRs hypomethylate their 5'-proximal 500 bp flank (down to `-42.3%` at `chr4:119.34 Mb`), whereas `7/7` `ERV1`/`HERV-E` canonical solo-LTRs hypermethylate flanking DNA (up to `+39.8%` at `LTR36 chr18`/`DLGAP1` and `+31.4%` at `HERV-E LTR2 chr3`/`CFAP91`; two-sided Mann-Whitney U `P = 6.29e-5`).
-- **Flagship Cardiorenal-Metabolic Hub (`figures/fig2_hml2_scan_00010_cardiometabolic.png`):** Non-reference 968-bp `LTR5_Hs` solo-LTR `HML2_SCAN_00010` (`chr15:63.08 Mb`, `TSD=TTTTTC`, `r²_EUR = 1.00`, `r²_AFR = 0.80`) drives divergent `LACTB` upregulation (16 GTEx tissues, Skeletal Muscle `P = 2.7e-17`) and `TPM1` downregulation/splicing (11 tissues, Artery `P = 9.8e-16`), colocalizing (`H4 = 0.96–0.999`) across 56 Open Targets v4 GWAS credible sets led by eGFR (`P = 3.6e-36`), Cystatin C (`P = 1.4e-31`), IDL lipid fractions (`P = 6.5e-25`, `PIP = 0.42`), and MVP multi-ancestry eGFR/creatinine (`P = 4.7e-17`, `PIP = 0.33`).
-- **Companion Leads & Killer Tests (`figures/fig3`, `figures/fig4`):** Includes `CURATED_PNMA8B` (`p.Gly163Ser` + `+GR` `RGG/RG`, Chronotype `P = 5.0e-10`, Frontal Cortex eQTL `H4 = 0.996`), `HML-2 1p31.1b` (`9/9` discordant donors track provirus `P = 0.0039`), `HML-2 19q13.12` (`ZNF585A` Kinnex polyA trap, Height `P = 1e-32`), `LTR10A` 57-bp ZEB1 VNTR (`ZNF554` continuous dose-response), and honest falsification verdicts for `HERV-W`/`NRCAM` plasma protein (`rs12056165` `PIP = 0.824` vs `0.000`; cortical DLPFC sQTL specific `PIP = 0.186`) and `HML-3 chr15` EBV (`n = 1,542` independent Mandage `P = 0.997` null).
+- **Flagship Cardiorenal-Metabolic Hub (`figures/fig2_hml2_scan_00010_cardiometabolic.png`, `figures/fig5_public_cohort_clinical_validation.png`):** Non-reference 968-bp `LTR5_Hs` solo-LTR `HML2_SCAN_00010` (`chr15:63.08 Mb`, `TSD=TTTTTC`, `r²_EUR = 1.00`, `r²_AFR = 0.80`) is uniformly protective across 13 renal, lipid, vascular, and clinical endpoints up to `n = 3.41M` (`Creatinine P = 3.27e-44`, `eGFR P = 3.87e-38`, `Cystatin C P = 6.13e-36`, `TG P = 2.05e-33`, `HDL P = 9.63e-33`, `SBP P = 4.20e-14`, clinical `CKD P = 2.71e-5` replicating in MVP `AA`/`HS`/`EU` and `CKDGen`, FinnGen R12 `RX_STATIN P = 7.65e-4`, `I9_HYPTENS P = 2.67e-3`, `CAD P = 4.72e-3`). GTEx v10 cis-peak and GCTA-COJO conditional audits exclude `LACTB` (`rs56318679` `+57.5 kb`, `CKD P = 0.83`, `CAD P = 0.82`, `r²_AFR = 0.044`) and lock `86.3%–100.0%` of the trans-ancestry 95% credible-set PIP across seven renal, IDL lipid, and **`TPM1` transcript-usage** QTLs onto the `1.35-kb` insertion bracket.
+- **Co-Flagship Cardiovascular & Platelet Hub (`LTR5_Hs chr4:119.34 Mb`, `figures/fig5_public_cohort_clinical_validation.png`):** `POLYLTR_LTR5_Hs_chr4_119342533` (`-42.3%` 5'-face 5mC valley, `rs1814813`, `r²_ALL = 1.00`) captures `100.0%` of the 40-SNP platelet count credible set (`P = 1.18e-40` in `2.26M`), locks at `r²_AFR = 0.988` to the ascending aorta `ARLN` (`C4orf3`) eQTL lead, and reaches genome-wide clinical CAD (`P = 5.04e-12` in `1.46M`; FinnGen R12 `I9_CORATHER P = 8.64e-8`, `I9_IHD P = 5.07e-7`; Biobank Japan `EA CAD P = 7.6e-3`). Exact GCTA-COJO confirms BP-independent CAD (`P_cond = 2.81e-8` conditioned on `rs57516093`; `P_cond = 1.16e-5` conditioned on DBP lead `rs6844263`, while DBP itself collapses to `P_cond = 0.879`).
+- **Secondary Validated Retroelement Leads & Honest Confounder Verdicts (`validation_20261212/`):** Exact ancestry-matched GCTA-COJO confirms `HML2_SCAN_00008` (`chr12:123.58 Mb`, `DDX55`/`TMED2`) as a completely independent secondary `HDL` (`P_cond = 9.32e-22`, `r²_EUR = 0.0016` vs `CCDC92`/`ZNF664`) and `WHRadjBMI` (`P_cond = 1.01e-11`) locus, and confirms `POLYLTR_MLT1A1_chr2` (`ENCODE dELS 0 bp`, `#1` `PLA2R1` adipose sQTL peak) as a trans-ancestry secondary Membranous Nephropathy modifier after joint conditioning on `rs17831251 + rs35771982` (`EU P_cond = 0.020`, `EA P_cond = 4.65e-5`, meta `P_cond = 4.16e-6`, `OR_cond = 1.21`; `PlatCrit` excluded at `P_cond = 0.120`). Also includes `CURATED_PNMA8B` (`p.Gly163Ser`, `98.3%` `PNMA8B` frontal cortex eQTL CS PIP, chronotype `P = 3.65e-8` with adjacent `rs145624414` `PIP = 0.878`), `HML-2 19q13.12` (`ZNF585A` polyA trap, Height `P = 5.55e-57`, FinnGen `8.13e-24`), and falsification/caveat audits for `HERV-W`/`NRCAM`, `HML-3 chr15` EBV (`P = 0.997`), and `HML2_SCAN_00020` (`LPA` KIV-2).
+
+![Public Biobank Validation and Trans-Ancestry Fine-Mapping](figures/fig5_public_cohort_clinical_validation.png)
 
 ---
 
