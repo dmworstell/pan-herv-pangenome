@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this code and data release if you use the Pan-HERV & Human Retroelement Pangenome Reference."
+title: "Pan-HERV & Human Retroelement Population Genetic Variation Reference (v1.0)"
+version: 1.0.0
+date-released: 2026-12-12
+repository-code: "https://github.com/dmworstell/pan-herv-pangenome"
+license: MIT
+authors:
+  - family-names: Murimi-Worstell
+    given-names: Daniel A.
+keywords:
+  - human endogenous retroviruses
+  - HERV
+  - HML-2
+  - LINE-1
+  - pangenome
+  - HPRC
+  - population genetics
+  - structural variation
